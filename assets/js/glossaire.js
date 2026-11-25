@@ -1607,6 +1607,11 @@ window.GLOSSAIRE = {
   "d": "Caudal : vers les pieds. Céphalique : vers la tête. Deux repères de direction employés pour décrire une prise ou une mobilisation.",
   "dom": "Biomécanique"
  },
+ "ccft": {
+  "t": "CCFT — test de flexion crânio-cervicale",
+  "d": "Test et entraînement des fléchisseurs cervicaux profonds avec un biofeedback de pression placé sous la nuque ; on progresse par paliers de 2 mmHg (22 à 30 mmHg).",
+  "dom": "Musculo-squelettique"
+ },
  "cci": {
   "t": "CCI — coefficient de corrélation intraclasse",
   "d": "Mesure de fiabilité (test-retest, inter-évaluateurs) entre 0 et 1 ; au-delà de 0,75, la fiabilité est bonne. ICC en anglais.",
@@ -1876,6 +1881,11 @@ window.GLOSSAIRE = {
   "t": "CMV — cytomégalovirus",
   "d": "Virus de la famille des herpès, souvent sans symptôme ; dangereux pendant la grossesse (surdité congénitale) et chez l'immunodéprimé.",
   "dom": "Physiopathologie"
+ },
+ "cmvi": {
+  "t": "CMVI — contraction maximale volontaire isométrique",
+  "d": "Force maximale produite en isométrie ; sert de référence pour doser une contraction (ex. : isométrie à 25 % de la CMVI dans la tendinopathie glutéale).",
+  "dom": "Physiologie"
  },
  "cntf": {
   "t": "CNTF — facteur neurotrophique ciliaire",
@@ -3522,6 +3532,11 @@ window.GLOSSAIRE = {
   "d": "Six niveaux d'autonomie à la marche, de l'impossible à l'indépendant en tout terrain.",
   "dom": "Neurologie"
  },
+ "facs": {
+  "t": "FACS — Facial Action Coding System",
+  "d": "Système d'Ekman et Friesen (1978, 2002) qui décrit tout mouvement visible du visage en unités d'action (AU), fondées sur l'anatomie musculaire.",
+  "dom": "Psychologie"
+ },
  "facteur_risque": {
   "t": "Facteur de risque",
   "d": "Caractéristique associée à une probabilité accrue de maladie, sans être forcément sa cause. Modifiable — tabac, sédentarité, poids — ou non : âge, sexe, génétique.",
@@ -3591,6 +3606,11 @@ window.GLOSSAIRE = {
   "t": "FCR — fléchisseur radial du carpe",
   "d": "Fléchit et incline le poignet du côté du pouce.",
   "dom": "Anatomie"
+ },
+ "fcr_reserve": {
+  "t": "FCR — fréquence cardiaque de réserve",
+  "d": "FC max − FC de repos ; base de la formule de Karvonen pour fixer une FC cible d'entraînement.",
+  "dom": "Physiologie"
  },
  "fcu": {
   "t": "FCU — fléchisseur ulnaire du carpe",
@@ -4162,6 +4182,11 @@ window.GLOSSAIRE = {
   "d": "Présence de glucose dans les urines : le seuil rénal de réabsorption, autour de 1,8 g/L de glycémie, est dépassé.",
   "dom": "Physiopathologie"
  },
+ "gmfcs": {
+  "t": "GMFCS — Gross Motor Function Classification System",
+  "d": "Classification de la motricité globale de l'enfant avec paralysie cérébrale en cinq niveaux, de I (marche sans limitation) à V (déplacement en fauteuil, très dépendant).",
+  "dom": "Neurologie"
+ },
  "gmfm": {
   "t": "GMFM — Gross Motor Function Measure",
   "d": "Échelle de la motricité globale de l'enfant, cotée de 0 à 3 sur cinq dimensions. Référence dans la paralysie cérébrale.",
@@ -4261,6 +4286,11 @@ window.GLOSSAIRE = {
   "t": "H0, H1 — hypothèses nulle et alternative",
   "d": "H0 affirme qu'il n'y a pas d'effet ou de lien ; H1 qu'il y en a un. Le test statistique dit si l'on peut rejeter H0.",
   "dom": "Recherche"
+ },
+ "haat": {
+  "t": "HAAT — Human Activity Assistive Technology",
+  "d": "Modèle de Cook et Hussey (1995) : la personne réalise une activité, dans un contexte, avec une technologie d'assistance ; les quatre composantes interagissent.",
+  "dom": "Démarche clinique"
  },
  "hads": {
   "t": "HADS — échelle d'anxiété et de dépression",
@@ -4451,6 +4481,11 @@ window.GLOSSAIRE = {
   "t": "Hiatus",
   "d": "Orifice de passage à travers une cloison. Le hiatus œsophagien du diaphragme est le siège des hernies hiatales.",
   "dom": "Anatomie"
+ },
+ "hiit": {
+  "t": "HIIT — entraînement fractionné à haute intensité",
+  "d": "Alternance de courtes périodes intenses et de récupération ; en réadaptation cardiaque, protocole 4 × 4 min à 85-95 % de la FCmax (Taylor, 2019).",
+  "dom": "Physiologie"
  },
  "hile": {
   "t": "Hile",
@@ -5632,6 +5667,11 @@ window.GLOSSAIRE = {
   "d": "Éverse le pied et soutient l'arche plantaire transversale.",
   "dom": "Anatomie"
  },
+ "lppr": {
+  "t": "LPPR — liste des produits et prestations remboursables",
+  "d": "Liste française, établie par la HAS, des dispositifs et aides techniques pris en charge par la Sécurité sociale.",
+  "dom": "Démarche clinique"
+ },
  "lps": {
   "t": "LPS — lipopolysaccharide",
   "d": "Composant de la paroi des bactéries Gram négatif ; libéré à leur lyse, c'est une endotoxine qui déclenche une inflammation violente (choc septique).",
@@ -5961,6 +6001,11 @@ window.GLOSSAIRE = {
   "t": "Mésothéliome",
   "d": "Cancer de la plèvre, lié à l'amiante, avec un délai d'apparition de plusieurs décennies.",
   "dom": "Physiopathologie"
+ },
+ "met_unite": {
+  "t": "MET — équivalent métabolique",
+  "d": "Rapport entre la dépense d'une activité et la dépense de repos (1 MET ≈ 3,5 mL O₂/kg/min). Légère < 3, modérée 3-5,9, vigoureuse ≥ 6 MET.",
+  "dom": "Physiologie"
  },
  "meta-analyse": {
   "t": "Méta-analyse",
@@ -7227,6 +7272,11 @@ window.GLOSSAIRE = {
   "d": "Pression capillaire glomérulaire, pression hydrostatique capsulaire et pression oncotique : leur bilan, environ 10 mmHg, fait la filtration.",
   "dom": "Physiologie"
  },
+ "pch": {
+  "t": "PCH — prestation de compensation du handicap",
+  "d": "Aide française qui finance les besoins liés au handicap, dont les aides techniques.",
+  "dom": "Démarche clinique"
+ },
  "pcr_sigle": {
   "t": "PCR — amplification en chaîne par polymérase",
   "d": "Technique qui multiplie un fragment d'ADN pour le rendre détectable. Base des tests virologiques.",
@@ -7236,6 +7286,11 @@ window.GLOSSAIRE = {
   "t": "PCS, MCS — scores résumés du SF-36",
   "d": "Physical Component Summary et Mental Component Summary : les deux scores synthétiques du questionnaire de qualité de vie SF-36.",
   "dom": "Recherche"
+ },
+ "pcs_symboles": {
+  "t": "PCS — Picture Communication Symbols",
+  "d": "Pictogrammes très utilisés sur les tableaux de communication améliorée et alternative, pour les personnes privées de parole ou dont la parole est limitée.",
+  "dom": "Démarche clinique"
  },
  "pd_l1": {
   "t": "PD-1, PD-L1 — point de contrôle immunitaire",
@@ -7471,6 +7526,11 @@ window.GLOSSAIRE = {
   "t": "Phosphocréatine",
   "d": "Réserve d'énergie immédiate du muscle : elle régénère l'ATP pendant les dix premières secondes d'un effort maximal.",
   "dom": "Physiologie"
+ },
+ "phq9": {
+  "t": "PHQ-9 — Patient Health Questionnaire",
+  "d": "Questionnaire de dépistage de la dépression en 9 items, score de 0 à 27.",
+  "dom": "Démarche clinique"
  },
  "pia": {
   "t": "PIA — pression intra-abdominale",
@@ -7927,6 +7987,11 @@ window.GLOSSAIRE = {
   "d": "Protéine fabriquée par la prostate, dosée dans le sang pour le dépistage et le suivi du cancer prostatique.",
   "dom": "Physiopathologie"
  },
+ "psfs": {
+  "t": "PSFS — Patient-Specific Functional Scale",
+  "d": "Échelle où le patient choisit les activités qu'il peine à réaliser et cote chacune de 0 (impossible) à 10 (comme avant).",
+  "dom": "Démarche clinique"
+ },
  "psp": {
   "t": "PSP — paralysie supranucléaire progressive",
   "d": "Syndrome parkinsonien atypique avec chutes précoces en arrière et paralysie du regard vertical.",
@@ -8197,6 +8262,11 @@ window.GLOSSAIRE = {
   "d": "Le module qui enchaîne recueil, hypothèses et décision à partir de cas cliniques réels.",
   "dom": "Démarche clinique"
  },
+ "rc_readaptation": {
+  "t": "RC — réadaptation cardiaque",
+  "d": "Programme global et multidisciplinaire centré sur l'exercice, l'éducation, le psychosocial et la nutrition, après un événement ou dans une maladie cardiovasculaire (ESC 2026).",
+  "dom": "Cardio-respiratoire"
+ },
  "rch": {
   "t": "RCH — rectocolite hémorragique",
   "d": "Inflammation continue de la muqueuse du rectum et du côlon, avec diarrhée glairo-sanglante.",
@@ -8401,6 +8471,11 @@ window.GLOSSAIRE = {
   "t": "Rigidité plastique",
   "d": "Résistance égale tout au long du mouvement passif, quelle que soit la vitesse, parfois « en roue dentée » : rigidité extrapyramidale du Parkinson, à distinguer de la spasticité.",
   "dom": "Neurologie"
+ },
+ "rir": {
+  "t": "RIR — répétitions en réserve",
+  "d": "Nombre de répétitions encore possibles avant l'échec musculaire à la fin d'une série ; RPE 10 = 0 RIR, RPE 8 = 2 RIR (Zourdos, 2016).",
+  "dom": "Physiologie"
  },
  "rmdq": {
   "t": "RMDQ — Roland-Morris Disability Questionnaire",
@@ -8907,6 +8982,11 @@ window.GLOSSAIRE = {
   "d": "Inflammation des sinus de la face, le plus souvent après une rhinite.",
   "dom": "Physiopathologie"
  },
+ "sip_position": {
+  "t": "SIP — système intégré de positionnement",
+  "d": "Ensemble de surfaces et d'appuis posturaux intégrés au fauteuil roulant pour le soutien, la stabilité, l'alignement et la répartition des pressions.",
+  "dom": "Démarche clinique"
+ },
  "sips_sits": {
   "t": "SIPS, SITS — la coiffe des rotateurs",
   "d": "Moyens mnémotechniques des quatre muscles de la coiffe : Supra-épineux, Infra-épineux, Petit rond (Teres minor), Sous-scapulaire.",
@@ -9191,6 +9271,11 @@ window.GLOSSAIRE = {
   "t": "Spondylolyse",
   "d": "Fracture de fatigue de l'isthme vertébral, souvent en L5, chez le jeune sportif en extension ; elle peut laisser glisser la vertèbre (spondylolisthésis). Stork test.",
   "dom": "Musculo-squelettique"
+ },
+ "sppb": {
+  "t": "SPPB — Short Physical Performance Battery",
+  "d": "Batterie de 3 épreuves (équilibre debout, marche de 4 m, 5 levers de chaise) notée de 0 à 12 ; un score inférieur à 10 signale un risque accru.",
+  "dom": "Démarche clinique"
  },
  "sppin": {
   "t": "SpPin — spécifique, positif, confirme",
@@ -9842,6 +9927,16 @@ window.GLOSSAIRE = {
   "d": "Capteurs de l'immunité innée qui reconnaissent les motifs microbiens et lancent la réponse inflammatoire.",
   "dom": "Physiopathologie"
  },
+ "tm6": {
+  "t": "TM6 — test de marche de 6 minutes",
+  "d": "Distance parcourue en 6 minutes sur un couloir de 30 m ; mesure de la capacité fonctionnelle à l'effort.",
+  "dom": "Démarche clinique"
+ },
+ "tmms24": {
+  "t": "TMMS-24 — Trait Meta-Mood Scale",
+  "d": "Auto-questionnaire de 24 items sur l'intelligence émotionnelle perçue : attention aux émotions, clarté des sentiments, réparation émotionnelle.",
+  "dom": "Psychologie"
+ },
  "tms": {
   "t": "TMS — troubles musculo-squelettiques",
   "d": "Atteintes d'origine professionnelle liées aux gestes répétitifs, aux postures contraignantes et aux efforts.",
@@ -9875,6 +9970,16 @@ window.GLOSSAIRE = {
  "topodiagnostic": {
   "t": "Topodiagnostic",
   "d": "En neurologie, déterminer où siège la lésion à partir des signes observés, avant même d'en chercher la cause.",
+  "dom": "Neurologie"
+ },
+ "tot_collier": {
+  "t": "TOT — Tubular Orthosis for Torticollis",
+  "d": "Collier souple tubulaire utilisé dans le torticolis musculaire congénital du nourrisson, quand le contrôle de la tête le permet : il rappelle la position médiane et limite l'inclinaison vers le côté atteint.",
+  "dom": "Musculo-squelettique"
+ },
+ "tot_tache": {
+  "t": "TOT — entraînement orienté vers la tâche",
+  "d": "Task-oriented training (Carr et Shepherd) : pratique répétée de tâches fonctionnelles entières ou de leurs parties ; dans la paralysie cérébrale, il améliore surtout les dimensions D et E de la GMFM.",
   "dom": "Neurologie"
  },
  "toux_assistee": {
@@ -10136,6 +10241,11 @@ window.GLOSSAIRE = {
   "t": "UC — unité de cours",
   "d": "L'unité d'enseignement, évaluée en deux temps par des fiches écrites individuelles.",
   "dom": "Recherche"
+ },
+ "ucin": {
+  "t": "UCIN — unité de soins intensifs néonatals",
+  "d": "Service qui accueille les nouveau-nés prématurés ou malades ; le kiné y soutient le positionnement et le développement.",
+  "dom": "Démarche clinique"
  },
  "ue_bpco": {
   "t": "UE — Union européenne",

@@ -148,3 +148,8 @@ body { font-family: 'Source Sans 3', sans-serif; background: var(--bg); color: v
 .rappel-lignes a { font-size: 14px; font-weight: 600; color: var(--text); text-decoration: none; background: var(--surface-2); border: 1px solid var(--border); border-radius: 999px; padding: 5px 13px; transition: border-color .15s, color .15s; }
 .rappel-lignes a:hover { border-color: var(--orange); color: var(--orange); }
 @media (max-width: 600px) { .rappel-liens { gap: 10px; padding: 12px 14px; } }
+/* sommaire des parties d'un module (cours regroupés par thème) */
+.module-sommaire { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 36px; }
+.module-sommaire a { font-size: 13px; font-weight: 600; padding: 6px 14px; border-radius: 999px; text-decoration: none; color: var(--mid); background: var(--surface); border: 1px solid var(--border); transition: all 0.15s; }
+.module-sommaire a:hover { color: var(--orange); border-color: var(--orange); }
+.tab-panel .section[id] { scroll-margin-top: 24px; }
