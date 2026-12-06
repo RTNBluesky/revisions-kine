@@ -2,7 +2,6 @@
    Thème sombre rose/rouge, aligné sur le reste du site. Aucune dépendance externe. */
 
 @import url('chrome.css');
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Sans+3:wght@300;400;500;600;700&display=swap');
 
 :root {
   --bg: #0f1117;
@@ -11,7 +10,7 @@
   --card2: #20243a;
   --ink: #e8eaf0;
   --muted: #9aa3b8;
-  --dim: #6a7388;
+  --dim: #7a8398;
   --line: rgba(255,255,255,0.08);
   --line-strong: rgba(255,255,255,0.14);
 
@@ -40,7 +39,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  font-family: 'Source Sans 3', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: var(--police-texte);
   font-size: 16px;
   line-height: 1.65;
   min-height: 100vh;
@@ -73,7 +72,7 @@ header.top .wrap { padding-bottom: 0; }
 header.top a { color: var(--muted); text-decoration: none; transition: color .2s; }
 header.top a:hover { color: var(--accent); }
 header.top h1 {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--police-titre);
   margin: 10px 0 4px;
   font-size: clamp(28px, 5vw, 44px);
   font-weight: 800;
@@ -121,7 +120,7 @@ a.card:hover {
 }
 a.card:hover::before { opacity: 1; }
 .card h2 {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--police-titre);
   margin: 0 0 6px;
   font-size: 1.35rem;
   font-weight: 800;
@@ -129,7 +128,7 @@ a.card:hover::before { opacity: 1; }
   color: var(--ink);
 }
 .card h3 {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--police-titre);
   margin: 0 0 4px; font-size: 1.05rem; color: var(--accent);
 }
 .card p { margin: 0; color: var(--muted); font-size: .93rem; }
@@ -177,7 +176,7 @@ a.card:hover::before { opacity: 1; }
   cursor: pointer;
   white-space: nowrap;
   font-family: inherit;
-  transition: all .2s;
+  transition: color .2s, background-color .2s, border-color .2s, box-shadow .2s, transform .2s, opacity .2s;
 }
 .btn.fiche {
   background: var(--accent-soft);
@@ -215,11 +214,11 @@ article.fiche {
 }
 article.fiche > :first-child { margin-top: 0; }
 article.fiche h1 {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--police-titre);
   font-size: 1.7rem; color: var(--accent); margin: 0 0 22px;
 }
 article.fiche h2 {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--police-titre);
   font-size: 1.3rem;
   line-height: 1.35;
   color: var(--accent);
@@ -336,7 +335,7 @@ article.fiche tbody tr:hover > :first-child { box-shadow: inset 3px 0 0 var(--ac
   background: linear-gradient(90deg, var(--accent-2), var(--accent), transparent);
 }
 .quiz-head h1 {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--police-titre);
   margin: 0 0 8px; font-size: 1.55rem; font-weight: 800;
   color: var(--ink); letter-spacing: -.4px;
 }
@@ -484,7 +483,7 @@ article.fiche tbody tr:hover > :first-child { box-shadow: inset 3px 0 0 var(--ac
   border-radius: 12px;
   padding: 16px 18px;
   cursor: pointer;
-  transition: all .18s;
+  transition: color .18s, background-color .18s, border-color .18s, box-shadow .18s, transform .18s, opacity .18s;
 }
 .mode:hover { border-color: rgba(var(--accent-rgb, 255,107,157), 0.45); background: rgba(var(--accent-rgb, 255,107,157), 0.06); }
 .mode.active {
@@ -519,7 +518,7 @@ article.fiche tbody tr:hover > :first-child { box-shadow: inset 3px 0 0 var(--ac
   padding: 4px 12px;
   font: inherit; font-size: .72rem; font-weight: 700;
   letter-spacing: .6px; text-transform: uppercase;
-  cursor: pointer; transition: all .2s;
+  cursor: pointer; transition: color .2s, background-color .2s, border-color .2s, box-shadow .2s, transform .2s, opacity .2s;
 }
 .mode-switch:hover { color: #fff; border-color: var(--accent); }
 
@@ -548,7 +547,7 @@ article.fiche tbody tr:hover > :first-child { box-shadow: inset 3px 0 0 var(--ac
   margin-bottom: 18px;
 }
 .score .big {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--police-titre);
   font-size: 2.4rem; font-weight: 900; color: var(--accent); line-height: 1.1;
 }
 .score .msg { color: var(--muted); margin: 6px 0 0; }
@@ -636,7 +635,7 @@ article.fiche ol.schema > li.schema-etape:hover {
 article.fiche ol.schema .schema-titre { display: block; color: var(--ink); font-weight: 700; }
 article.fiche ol.schema .schema-titre strong { color: inherit; font-weight: inherit; }
 article.fiche ol.schema .schema-lettre {
-  display: block; font-family: 'Playfair Display', serif; font-size: 1.6rem;
+  display: block; font-family: var(--police-titre); font-size: 1.6rem;
   line-height: 1; color: var(--accent); font-weight: 900;
 }
 article.fiche ol.schema .schema-detail { display: block; font-size: .86rem; font-weight: 600; color: var(--accent-4); }

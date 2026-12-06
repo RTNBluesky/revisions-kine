@@ -10,6 +10,9 @@
     <link rel="manifest" href="../../site.webmanifest">
     <meta name="theme-color" content="#0f1117">
     <link rel="stylesheet" href="../../assets/css/acces.css">
+    <link rel="preload" href="../../assets/polices/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../../assets/polices/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../../assets/css/polices.css">
     <link rel="stylesheet" href="../../assets/css/glossaire.css">
     <script src="../../assets/js/acces.js"></script>
     <title>Fiche 1 — Génétique et évolution | SVT Terminale</title>
@@ -25,7 +28,7 @@
   --border: #2a3050; --tag-bg: #161922;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', system-ui, sans-serif; font-size: 15px; line-height: 1.7; }
+body { background: var(--bg); color: var(--text); font-family: var(--police-texte); font-size: 15px; line-height: 1.7; }
 
 header {
   background: linear-gradient(135deg, #0f1117 0%, #0f1117 100%);
@@ -37,7 +40,7 @@ header h1 { font-size: 2rem; font-weight: 800; color: #e8eaf0; }
 header .meta { color: var(--muted); font-size: 0.88rem; display: flex; gap: 1.5rem; flex-wrap: wrap; margin-top: 0.25rem; }
 
 nav { background: var(--bg2); border-bottom: 1px solid var(--border); padding: 0.75rem 2.5rem; display: flex; gap: 0.6rem; flex-wrap: wrap; }
-nav a { color: var(--muted); text-decoration: none; font-size: 0.82rem; padding: 0.3rem 0.8rem; border-radius: 20px; background: var(--bg3); transition: all 0.2s; }
+nav a { color: var(--muted); text-decoration: none; font-size: 0.82rem; padding: 0.3rem 0.8rem; border-radius: 20px; background: var(--bg3); transition: color 0.2s, background-color 0.2s, border-color 0.2s, box-shadow 0.2s, transform 0.2s, opacity 0.2s; }
 nav a:hover { color: var(--accent); background: var(--tag-bg); }
 
 main { max-width: 960px; margin: 0 auto; padding: 2rem 2.5rem; }
@@ -86,7 +89,7 @@ tr:nth-child(even) td { background: #0f1117; }
 .important { background: #0f1117; border: 1px solid #2a3050; border-radius: 8px; padding: 0.8rem 1.1rem; margin: 0.8rem 0; color: var(--accent3); }
 .important::before { content: "⚠ À retenir — "; font-weight: 700; }
 
-.schema-box { background: var(--bg3); border: 1px dashed var(--border); border-radius: 8px; padding: 1rem; margin: 0.8rem 0; font-family: monospace; font-size: 0.85rem; color: var(--accent2); line-height: 2; white-space: pre; }
+.schema-box { background: var(--bg3); border: 1px dashed var(--border); border-radius: 8px; padding: 1rem; margin: 0.8rem 0; font-family: monospace; font-size: 0.85rem; color: var(--accent2); line-height: 2; white-space: pre; overflow-x: auto; }
 
 .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem; }
 @media(max-width:640px) { .grid2 { grid-template-columns: 1fr; } }
@@ -366,12 +369,12 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
           <h3>La sélection naturelle</h3>
           <p>Certains phénotypes conférent un avantage reproductif dans un environnement donné → modification des fréquences alléliques au fil des générations.</p>
 
-          <table>
+          <div class="tdefile"><table>
             <tr><th>Type de sélection</th><th>Effet sur la population</th><th>Exemple</th></tr>
             <tr><td>Directionnelle</td><td>Déplace la moyenne vers un extrême</td><td>Phalène du bouleau (mélanisme industriel)</td></tr>
             <tr><td>Stabilisante</td><td>Élimine les extrêmes, favorise la moyenne</td><td>Poids de naissance humain</td></tr>
             <tr><td>Diversifiante</td><td>Favorise les deux extrêmes → polymorphisme</td><td>Bec des pinsons des Galápagos</td></tr>
-          </table>
+          </table></div>
 
           <div class="card yellow">
             <h4 style="margin-top:0"><span class="def" data-terme="drepanocytose">Drépanocytose</span> et paludisme — avantage de l'hétérozygote</h4>
@@ -393,13 +396,13 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
           <p>Déplacement d'individus entre populations → échange d'allèles → tend à <strong>homogénéiser</strong> les fréquences alléliques entre populations et à s'opposer à la différenciation.</p>
 
           <h3>Bilan des forces évolutives</h3>
-          <table>
+          <div class="tdefile"><table>
             <tr><th>Force</th><th>Dirigée ?</th><th>Effet principal</th></tr>
             <tr><td>Mutation</td><td>Non (aléatoire)</td><td>Crée de nouveaux allèles</td></tr>
             <tr><td>Sélection naturelle</td><td>Oui (par l'environnement)</td><td>Modifie les fréquences selon la valeur sélective</td></tr>
             <tr><td>Dérive génétique</td><td>Non (hasard)</td><td>Fixe ou élimine des allèles (surtout petites pop.)</td></tr>
             <tr><td>Migration</td><td>Variable</td><td>Homogénéise les populations</td></tr>
-          </table>
+          </table></div>
 
           <h3>La spéciation</h3>
           <div class="def-box">
@@ -504,13 +507,13 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
           </div>
 
           <h4>Exemples de transmission culturelle chez les animaux</h4>
-          <table>
+          <div class="tdefile"><table>
             <tr><th>Comportement</th><th>Espèce</th><th>Mode de transmission</th></tr>
             <tr><td><strong>Chant des oiseaux</strong></td><td>Pinsons, mésanges</td><td>Apprentissage par imitation du chant des adultes — variations régionales (« dialectes »)</td></tr>
             <tr><td><strong>Utilisation d'outils</strong></td><td>Chimpanzés</td><td>Transmission par observation et imitation (casser des noix avec pierres, pêche aux termites avec brindille)</td></tr>
             <tr><td><strong>Lavage des aliments</strong></td><td>Macaques du Japon</td><td>Comportement apparu chez un individu, propagé à tout le groupe par imitation</td></tr>
             <tr><td><strong>Techniques de chasse</strong></td><td>Orques, humains</td><td>Transmises de génération en génération au sein du groupe social</td></tr>
-          </table>
+          </table></div>
 
           <h4>L'empreinte comportementale (imprinting)</h4>
           <p>Certains comportements s'acquièrent lors d'une <strong>période sensible</strong> (fenêtre temporelle critique au cours du développement).</p>
@@ -533,12 +536,12 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
           </div>
 
           <h3>Bilan — Sources de diversité non héréditaires (au sens mendélien)</h3>
-          <table>
+          <div class="tdefile"><table>
             <tr><th>Mécanisme</th><th>Nature</th><th>Transmissible ?</th></tr>
             <tr><td>Symbiose (lichen, mycorhize, corail)</td><td>Acquis durant la vie</td><td>Non (doit être réacquis)</td></tr>
             <tr><td>Apprentissage culturel / imitation</td><td>Comportemental</td><td>Oui, par transmission sociale (non génétique)</td></tr>
             <tr><td>Épigénétique comportementale</td><td>Moléculaire (méthylation…)</td><td>Parfois, sur quelques générations</td></tr>
-          </table>
+          </table></div>
         </section>
 
         <!-- MOTS CLÉS -->
@@ -591,7 +594,7 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
           </div>
         </section>
 
-        <a href="../qcm/qcm1-genetique-evolution.html" style="display:block;background:linear-gradient(135deg,rgba(32,36,58,.14),rgba(32,36,58,.14));border:1px solid rgba(58,64,96,.35);border-radius:12px;padding:1.2rem;text-align:center;text-decoration:none;color:#e8eaf0;margin-top:2rem;font-weight:700;transition:all .2s">🎯 Tester mes connaissances — QCM Fiche 1</a>
+        <a href="../qcm/qcm1-genetique-evolution.html" style="display:block;background:linear-gradient(135deg,rgba(32,36,58,.14),rgba(32,36,58,.14));border:1px solid rgba(58,64,96,.35);border-radius:12px;padding:1.2rem;text-align:center;text-decoration:none;color:#e8eaf0;margin-top:2rem;font-weight:700;transition: color .2s, background-color .2s, border-color .2s, box-shadow .2s, transform .2s, opacity .2s">🎯 Tester mes connaissances — QCM Fiche 1</a>
 
       </main>
       <!-- suite -->

@@ -10,6 +10,9 @@
     <link rel="manifest" href="../site.webmanifest">
     <meta name="theme-color" content="#0f1117">
     <link rel="stylesheet" href="../assets/css/acces.css">
+    <link rel="preload" href="../assets/polices/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../assets/polices/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../assets/css/polices.css">
     <link rel="stylesheet" href="../assets/css/glossaire.css">
     <script src="../assets/js/acces.js"></script>
     <title>Antisèche SVT — À lire juste avant le bac</title>
@@ -20,17 +23,17 @@
     <style>
 :root{
   --bg:#0f1117; --bg2:#0f1117; --bg3:#0f1117; --border:#2a3050;
-  --text:#e8eaf0; --muted:#6a7388;
+  --text:#e8eaf0; --muted:#7a8398;
   --c1:var(--accent-2, #ff5c6b); --c2:var(--accent-2, #ff5c6b); --c3:var(--accent-4, #ff8fa3); --c4:var(--accent-4, #ff8fa3); --bonus:var(--accent-3, #f472b6); --red:#ff5c6b;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--text);font-family:'Segoe UI',system-ui,sans-serif;font-size:14px;line-height:1.55}
+body{background:var(--bg);color:var(--text);font-family:var(--police-texte);font-size:14px;line-height:1.55}
 header{background:linear-gradient(135deg,#0f1117 0%,#0f1117 100%);border-bottom:3px solid var(--c3);padding:1.5rem 2rem 1.2rem;text-align:center}
 header .badge{font-size:.7rem;text-transform:uppercase;letter-spacing:3px;color:var(--c3);font-weight:700;margin-bottom:.3rem}
 header h1{font-size:1.8rem;font-weight:800;color:#e8eaf0;line-height:1.2}
 header p.sub{color:var(--muted);font-size:.85rem;margin-top:.4rem;max-width:600px;margin-left:auto;margin-right:auto}
-nav.jumpbar{position:sticky;top:0;z-index:100;background:rgba(15,17,23,0.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);padding:.7rem 1rem;display:flex;gap:.4rem;flex-wrap:wrap;justify-content:center}
-nav.jumpbar a{font-size:.72rem;font-weight:700;text-decoration:none;padding:.3rem .7rem;border-radius:14px;border:1px solid var(--border);color:var(--muted);transition:all .15s}
+nav.jumpbar{background:rgba(15,17,23,0.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);padding:.7rem 1rem;display:flex;gap:.4rem;flex-wrap:wrap;justify-content:center}
+nav.jumpbar a{font-size:.72rem;font-weight:700;text-decoration:none;padding:.3rem .7rem;border-radius:14px;border:1px solid var(--border);color:var(--muted);transition: color .15s, background-color .15s, border-color .15s, box-shadow .15s, transform .15s, opacity .15s}
 nav.jumpbar a:hover{color:#e8eaf0;background:var(--bg3)}
 nav.jumpbar a.t1{border-color:var(--c1);color:var(--c1)}
 nav.jumpbar a.t2{border-color:var(--c2);color:var(--c2)}

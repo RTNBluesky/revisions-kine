@@ -9,14 +9,14 @@
     <link rel="manifest" href="site.webmanifest">
     <meta name="theme-color" content="#0f1117">
     <link rel="stylesheet" href="assets/css/acces.css">
+    <link rel="preload" href="assets/polices/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/polices/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/css/polices.css">
     <link rel="stylesheet" href="assets/css/themes.css">
     <link rel="stylesheet" href="assets/css/lecture.css">
     <script src="assets/js/acces.js"></script>
     <title>Accueil — Révisions Kinésithérapie</title>
     <meta name="description" content="Choisis ton année — 4 années de kinésithérapie : K1, K2, K3, K4..">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&amp;family=Source+Sans+3:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
     <style>
 :root {
   --bg: #0f1117;
@@ -25,7 +25,7 @@
   --card2: #20243a;
   --ink: #e8eaf0;
   --muted: #9aa3b8;
-  --dim: #6a7388;
+  --dim: #7a8398;
   --border: rgba(255,255,255,0.08);
   --border-strong: rgba(255,255,255,0.14);
   --accent: #ff6b9d;
@@ -37,7 +37,7 @@
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body {
-  font-family: 'Source Sans 3', system-ui, sans-serif;
+  font-family: var(--police-texte);
   background: var(--bg);
   color: var(--ink);
   line-height: 1.6;
@@ -81,7 +81,7 @@ main { flex: 1; }
   box-shadow: 0 0 10px var(--accent);
 }
 .hero h1 {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--police-titre);
   font-size: clamp(44px, 8vw, 84px);
   font-weight: 900;
   line-height: 1.02;
@@ -137,7 +137,7 @@ main { flex: 1; }
   padding: 36px 32px;
   text-decoration: none;
   color: inherit;
-  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  transition: color 0.35s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.35s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.35s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.35s cubic-bezier(0.4, 0, 0.2, 1), transform 0.35s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.35s cubic-bezier(0.4, 0, 0.2, 1);
   position: relative;
   overflow: hidden;
   display: flex;
@@ -182,7 +182,7 @@ main { flex: 1; }
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: 'Playfair Display', serif;
+  font-family: var(--police-titre);
   font-weight: 900;
   font-size: 38px;
   color: #e8eaf0;
@@ -199,7 +199,7 @@ main { flex: 1; }
   margin-bottom: 4px;
 }
 .year-title {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--police-titre);
   font-size: 34px;
   font-weight: 800;
   line-height: 1.05;
@@ -228,7 +228,7 @@ main { flex: 1; }
   font-size: 24px;
   font-weight: 800;
   color: var(--year-accent, var(--accent2));
-  font-family: 'Playfair Display', serif;
+  font-family: var(--police-titre);
   line-height: 1;
 }
 .year-card .stat .lbl {
@@ -289,7 +289,7 @@ main { flex: 1; }
   background: var(--border);
 }
 .extra-divider .ed-label {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--police-titre);
   font-size: clamp(20px, 2.5vw, 26px);
   font-weight: 800;
   background: linear-gradient(135deg, #20243a, #20243a 60%, #20243a);

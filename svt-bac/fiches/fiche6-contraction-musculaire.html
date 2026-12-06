@@ -10,6 +10,9 @@
     <link rel="manifest" href="../../site.webmanifest">
     <meta name="theme-color" content="#0f1117">
     <link rel="stylesheet" href="../../assets/css/acces.css">
+    <link rel="preload" href="../../assets/polices/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../../assets/polices/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../../assets/css/polices.css">
     <link rel="stylesheet" href="../../assets/css/glossaire.css">
     <script src="../../assets/js/acces.js"></script>
     <title>Fiche 6 — Contraction musculaire et apport d'énergie | SVT Terminale</title>
@@ -29,11 +32,11 @@
   --yellow: var(--accent-4, #ff8fa3);
   --purple: var(--accent-3, #f472b6);
   --text: #e8eaf0;
-  --muted: #6a7388;
+  --muted: #7a8398;
   --border: #2a3050;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--text);font-family:'Segoe UI',system-ui,sans-serif;font-size:15px;line-height:1.75}
+body{background:var(--bg);color:var(--text);font-family:var(--police-texte);font-size:15px;line-height:1.75}
 
 /* ── HEADER ── */
 header{
@@ -52,12 +55,11 @@ nav{
   border-bottom:1px solid var(--border);
   padding:.65rem 2.5rem;
   display:flex;gap:.45rem;flex-wrap:wrap;
-  position:sticky;top:0;z-index:100;
 }
 nav a{
   color:var(--muted);text-decoration:none;font-size:.78rem;
   padding:.25rem .75rem;border-radius:16px;background:var(--bg3);
-  border:1px solid transparent;transition:all .15s;
+  border:1px solid transparent;transition: color .15s, background-color .15s, border-color .15s, box-shadow .15s, transform .15s, opacity .15s;
 }
 nav a:hover{color:var(--orange);border-color:var(--orange);background:rgba(32,36,58,.08)}
 
@@ -96,12 +98,12 @@ p{margin-bottom:.6rem}
 .card.p{border-left:4px solid var(--purple)}
 
 /* ── DEF BOX ── */
-.def{
+div.def{
   background:#0f1117;border:1px solid #2a3050;
   border-radius:8px;padding:.85rem 1.1rem;margin:.5rem 0 .9rem;
 }
-.def .lbl{font-size:.68rem;text-transform:uppercase;letter-spacing:1.5px;color:var(--blue);font-weight:700;margin-bottom:.25rem}
-.def strong{color:var(--green)}
+div.def .lbl{font-size:.68rem;text-transform:uppercase;letter-spacing:1.5px;color:var(--blue);font-weight:700;margin-bottom:.25rem}
+div.def strong{color:var(--green)}
 
 /* ── WARN BOX ── */
 .warn{
@@ -171,14 +173,14 @@ tr:nth-child(even) td{background:#0f1117}
   padding:1.2rem 1.5rem;margin-bottom:2rem;
 }
 .plan ol{list-style:none;padding:0;display:flex;flex-direction:column;gap:.4rem}
-.plan ol li{display:flex;align-items:flex-start;gap:.7rem;font-size:.88rem}
+.plan ol li{position:relative;padding-left:2rem;font-size:.88rem;overflow-wrap:anywhere}
 .plan ol li::before{
   counter-increment:plan;
   content:counter(plan);
   background:var(--orange);color:#e8eaf0;
   min-width:20px;height:20px;border-radius:50%;
   display:flex;align-items:center;justify-content:center;
-  font-size:.72rem;font-weight:700;margin-top:.18rem;flex-shrink:0;
+  font-size:.72rem;font-weight:700;position:absolute;left:0;top:.18rem;
 }
 .plan ol{counter-reset:plan}
 
@@ -331,14 +333,14 @@ footer{text-align:center;padding:1.8rem;color:var(--muted);font-size:.78rem;bord
             </svg>
           </div>
 
-          <table>
+          <div class="tdefile"><table>
             <tr><th>Repère</th><th>Contenu</th><th>Lors de la contraction</th></tr>
             <tr><td><span style="color:var(--accent-2, #ff5c6b);font-weight:700">Bande I</span></td><td>Actine seule</td><td>S'amincit (raccourcit)</td></tr>
             <tr><td><span style="color:var(--accent-4, #ff8fa3);font-weight:700">Bande A</span></td><td>Myosine + zone de chevauchement</td><td>Longueur constante</td></tr>
             <tr><td><span style="color:var(--accent-4, #ff8fa3);font-weight:700">Zone H</span></td><td>Myosine seule (centre)</td><td>Disparaît (<span class="def" data-terme="actine">actine</span> la remplace)</td></tr>
             <tr><td><span style="color:var(--accent-2, #ff5c6b);font-weight:700">Ligne Z</span></td><td>Limite du sarcomère, ancre l'actine</td><td>Les deux lignes Z se rapprochent</td></tr>
             <tr><td><span style="color:var(--accent-3, #f472b6);font-weight:700">Ligne M</span></td><td>Ancre les filaments de <span class="def" data-terme="myosine">myosine</span></td><td>Reste au centre</td></tr>
-          </table>
+          </table></div>
 
           <div class="def">
             <div class="lbl">Protéines régulatrices</div>
@@ -576,7 +578,7 @@ footer{text-align:center;padding:1.8rem;color:var(--muted);font-size:.78rem;bord
           </div>
 
           <h3>Dopage — substances et risques</h3>
-          <table>
+          <div class="tdefile"><table>
             <tr><th>Substance</th><th>Mécanisme</th><th>Risques</th></tr>
             <tr>
               <td><strong>Stéroïdes anabolisants</strong><br><span style="color:var(--muted);font-size:.8rem">dérivés <span class="def" data-terme="testosterone">testostérone</span></span></td>
@@ -589,11 +591,11 @@ footer{text-align:center;padding:1.8rem;color:var(--muted);font-size:.78rem;bord
               <td>Fractures de fatigue masquées, fragilité osseuse, <span class="def" data-terme="immunodepression">immunosuppression</span></td>
             </tr>
             <tr>
-              <td><strong><span class="def" data-terme="epo">EPO</span></strong><br><span style="color:#6a7388;font-size:.8rem">érythropoïétine</span></td>
+              <td><strong><span class="def" data-terme="epo">EPO</span></strong><br><span style="color:#7a8398;font-size:.8rem">érythropoïétine</span></td>
               <td>↑ Production de globules rouges → ↑ transport O₂ → ↑ endurance</td>
               <td>Épaississement du sang → ↑ risque de caillots, <span class="def" data-terme="infarctus">infarctus</span>, <span class="def" data-terme="avc">AVC</span> (surtout la nuit)</td>
             </tr>
-          </table>
+          </table></div>
         </section>
 
         <!-- ══════════════════════════════════════════
@@ -617,7 +619,7 @@ footer{text-align:center;padding:1.8rem;color:var(--muted);font-size:.78rem;bord
           <p>La <strong>glycémie</strong> est maintenue à <strong>~1 g/L</strong>. Les cellules <strong>glucodépendantes</strong> (neurones, <span class="def" data-terme="erythrocyte">hématies</span>, cellules médullosurrénales) consomment ~10 g/h → sans régulation, les réserves s'épuisent en &lt; 2 h.</p>
 
           <h3>Organes effecteurs</h3>
-          <table>
+          <div class="tdefile"><table>
             <tr><th>Organe</th><th><span class="def" data-terme="hyperglycemie">Hyperglycémie</span> (après repas)</th><th><span class="def" data-terme="hypoglycemie">Hypoglycémie</span> (à jeun)</th></tr>
             <tr>
               <td><strong>Foie</strong> ★</td>
@@ -634,7 +636,7 @@ footer{text-align:center;padding:1.8rem;color:var(--muted);font-size:.78rem;bord
               <td>Lipogenèse (stockage en triglycérides)</td>
               <td><span class="def" data-terme="lipolyse">Lipolyse</span> → acides gras + glycérol pour le foie</td>
             </tr>
-          </table>
+          </table></div>
 
           <div class="def">
             <div class="lbl">Néoglucogenèse</div>
@@ -749,7 +751,7 @@ footer{text-align:center;padding:1.8rem;color:var(--muted);font-size:.78rem;bord
         </section>
 
 
-        <a href="../qcm/qcm6-contraction-musculaire.html" style="display:block;background:linear-gradient(135deg,rgba(32,36,58,.14),rgba(32,36,58,.14));border:1px solid rgba(58,64,96,.35);border-radius:12px;padding:1.2rem;text-align:center;text-decoration:none;color:#e8eaf0;margin-top:2rem;font-weight:700;transition:all .2s">🎯 Tester mes connaissances — QCM Fiche 6</a>
+        <a href="../qcm/qcm6-contraction-musculaire.html" style="display:block;background:linear-gradient(135deg,rgba(32,36,58,.14),rgba(32,36,58,.14));border:1px solid rgba(58,64,96,.35);border-radius:12px;padding:1.2rem;text-align:center;text-decoration:none;color:#e8eaf0;margin-top:2rem;font-weight:700;transition: color .2s, background-color .2s, border-color .2s, box-shadow .2s, transform .2s, opacity .2s">🎯 Tester mes connaissances — QCM Fiche 6</a>
 
       </main>
       <!-- suite -->

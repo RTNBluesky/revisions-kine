@@ -13,7 +13,7 @@
 
   var VIT = 25, GAIN = 10, PAS = 0.004, L = 80, H = 22;
   var NS = 'http://www.w3.org/2000/svg';
-  var POLICE = 'system-ui,-apple-system,Segoe UI,Roboto,sans-serif';
+  var POLICE = "'Source Sans 3',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif";
   var compteur = 0;
 
   /* ------------------------------------------------ les ondes */

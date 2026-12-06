@@ -10,6 +10,9 @@
     <link rel="manifest" href="../../site.webmanifest">
     <meta name="theme-color" content="#0f1117">
     <link rel="stylesheet" href="../../assets/css/acces.css">
+    <link rel="preload" href="../../assets/polices/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../../assets/polices/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../../assets/css/polices.css">
     <link rel="stylesheet" href="../../assets/css/glossaire.css">
     <script src="../../assets/js/acces.js"></script>
     <title>Fiche 2 — À la recherche du passé géologique | SVT Terminale</title>
@@ -25,13 +28,13 @@
   --border: #2a3050; --tag-bg: #161922;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', system-ui, sans-serif; font-size: 15px; line-height: 1.7; }
+body { background: var(--bg); color: var(--text); font-family: var(--police-texte); font-size: 15px; line-height: 1.7; }
 header { background: linear-gradient(135deg, #0f1117 0%, #0f1117 100%); border-bottom: 2px solid var(--accent); padding: 2rem 2.5rem; display: flex; flex-direction: column; gap: 0.5rem; }
 header .tag { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 2px; color: var(--accent); font-weight: 700; }
 header h1 { font-size: 2rem; font-weight: 800; color: #e8eaf0; }
 header .meta { color: var(--muted); font-size: 0.88rem; display: flex; gap: 1.5rem; flex-wrap: wrap; margin-top: 0.25rem; }
 nav { background: var(--bg2); border-bottom: 1px solid var(--border); padding: 0.75rem 2.5rem; display: flex; gap: 0.6rem; flex-wrap: wrap; }
-nav a { color: var(--muted); text-decoration: none; font-size: 0.82rem; padding: 0.3rem 0.8rem; border-radius: 20px; background: var(--bg3); transition: all 0.2s; }
+nav a { color: var(--muted); text-decoration: none; font-size: 0.82rem; padding: 0.3rem 0.8rem; border-radius: 20px; background: var(--bg3); transition: color 0.2s, background-color 0.2s, border-color 0.2s, box-shadow 0.2s, transform 0.2s, opacity 0.2s; }
 nav a:hover { color: var(--accent); background: var(--tag-bg); }
 main { max-width: 960px; margin: 0 auto; padding: 2rem 2.5rem; }
 section { margin-bottom: 2.5rem; }
@@ -129,13 +132,13 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
           <h3>1.2 Datation absolue (radiométrie)</h3>
           <p>La <strong>radiochronologie</strong> utilise la désintégration d'isotopes radioactifs pour dater des roches ou fossiles.</p>
 
-          <table>
+          <div class="tdefile"><table>
             <tr><th>Méthode</th><th>Isotope parent → fils</th><th><span class="def" data-terme="isotopique">Demi-vie</span></th><th>Application</th></tr>
             <tr><td>Carbone 14</td><td>¹⁴C → ¹⁴N</td><td>5 730 ans</td><td>Matière organique ≤ 50 000 ans</td></tr>
             <tr><td>Potassium-Argon</td><td>⁴⁰K → ⁴⁰Ar</td><td>1,25 Ga</td><td>Roches volcaniques, très anciennes</td></tr>
             <tr><td>Rubidium-Strontium</td><td>⁸⁷Rb → ⁸⁷Sr</td><td>48,8 Ga</td><td>Roches très anciennes</td></tr>
             <tr><td>Uranium-Plomb</td><td>²³⁸U → ²⁰⁶Pb</td><td>4,47 Ga</td><td>Zircons, très anciennes</td></tr>
-          </table>
+          </table></div>
 
           <div class="schema-box">
             Loi de désintégration : N(t) = N₀ × (1/2)^(t/T½)
@@ -175,13 +178,13 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
           </div>
 
           <h3>2.2 Les roches magmatiques comme marqueurs tectoniques</h3>
-          <table>
+          <div class="tdefile"><table>
             <tr><th>Type de roche</th><th>Formation</th><th>Contexte géodynamique</th></tr>
             <tr><td>Basalte (<span class="def" data-terme="morb_sigle">MORB</span>)</td><td><span class="def" data-terme="volcanisme">Volcanisme</span> effusif sous-marin</td><td>Dorsale <span class="def" data-terme="oceanique">océanique</span></td></tr>
             <tr><td>Andésite</td><td>Volcanisme explosif</td><td>Zone de <span class="def" data-terme="subduction">subduction</span></td></tr>
             <tr><td>Granite</td><td>Magma refroidi lentement en profondeur</td><td>Collision / zones continentales</td></tr>
             <tr><td>Gabbro</td><td>Solidification lente du magma basaltique</td><td>Plancher océanique (lithosphère)</td></tr>
-          </table>
+          </table></div>
 
           <h3>2.3 Les roches métamorphiques</h3>
           <p>Formées par transformation de roches préexistantes sous l'effet de la <strong>pression et/ou température</strong> sans fusion totale.</p>
@@ -253,12 +256,12 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
           <h3>3.4 Le métamorphisme de subduction</h3>
           <p>Au cours de la subduction, la lithosphère océanique (gabbros) subit des transformations minéralogiques à l'état solide sous l'effet de <strong>P, T et hydratation</strong> → le <strong>métamorphisme</strong>.</p>
 
-          <table>
+          <div class="tdefile"><table>
             <tr><th>Faciès</th><th>Conditions</th><th>Minéraux indicateurs</th><th>Contexte</th></tr>
             <tr><td><strong>Schistes verts</strong></td><td>BP / BT + hydratation</td><td>Hornblende, actinote, chlorite</td><td>Éloignement de la dorsale</td></tr>
             <tr><td><strong>Schistes bleus</strong></td><td>HP / BT</td><td><strong>Glaucophane</strong> (bleu), lawsonite</td><td>Début de subduction</td></tr>
             <tr><td><strong>Éclogites</strong></td><td>HP / HT</td><td><strong>Grenat, jadéite, coésite</strong></td><td>Subduction profonde</td></tr>
-          </table>
+          </table></div>
 
           <div class="important">
             Le couple <strong>schistes bleus + éclogites</strong> est la signature d'une ancienne zone de subduction. La <strong>coésite</strong> (forme de quartz stable à très haute pression) témoigne d'une subduction continentale profonde (ex. massif de Dora Maira, Alpes italiennes).
@@ -282,7 +285,7 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
           <h2>4. Reconstitution des paléoenvironnements</h2>
 
           <h3>4.1 Principaux marqueurs</h3>
-          <table>
+          <div class="tdefile"><table>
             <tr><th>Marqueur</th><th>Information fournie</th></tr>
             <tr><td>Pollens fossiles</td><td>Végétation, climat passé (palynologie)</td></tr>
             <tr><td>Rapport ¹⁸O/¹⁶O (foraminifères)</td><td>Température des océans, volume des glaces</td></tr>
@@ -290,10 +293,10 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
             <tr><td>Coraux fossiles</td><td>T° eau, salinité, acidité</td></tr>
             <tr><td>Sédiments glaciaires (tillites)</td><td>Présence de glace dans le passé</td></tr>
             <tr><td>Évaporites (gypse, sel)</td><td>Milieu marin peu profond et aride</td></tr>
-          </table>
+          </table></div>
 
           <h3>4.2 Les grandes ères géologiques (à connaître)</h3>
-          <table>
+          <div class="tdefile"><table>
             <tr><th>Ère</th><th>Début</th><th>Événements majeurs</th></tr>
             <tr><td>Hadéen</td><td>4 540 Ma</td><td>Formation Terre, bombardement météoritique</td></tr>
             <tr><td>Archéen</td><td>4 000 Ma</td><td>Premières cellules procaryotes (~3,5 Ga)</td></tr>
@@ -301,7 +304,7 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
             <tr><td>Paléozoïque</td><td>541 Ma</td><td>Explosion cambrienne, colonisation des terres</td></tr>
             <tr><td>Mésozoïque</td><td>252 Ma</td><td>Dinosaures, Pangée, angiospermes</td></tr>
             <tr><td>Cénozoïque</td><td>66 Ma</td><td>Mammifères, Himalaya, glaciations quaternaires</td></tr>
-          </table>
+          </table></div>
 
           <div class="important">
             Les 5 grandes extinctions de masse : Ordovicien-Silurien, Dévonien, Permien-Trias (la plus grande : ~96 % des espèces marines), Trias-Jurassique, Crétacé-Paléogène (−KPg : astéroïde, fin des dinosaures non-aviens).
@@ -346,7 +349,7 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
         </section>
 
 
-        <a href="../qcm/qcm2-passe-geologique.html" style="display:block;background:linear-gradient(135deg,rgba(32,36,58,.14),rgba(32,36,58,.14));border:1px solid rgba(58,64,96,.35);border-radius:12px;padding:1.2rem;text-align:center;text-decoration:none;color:#e8eaf0;margin-top:2rem;font-weight:700;transition:all .2s">🎯 Tester mes connaissances — QCM Fiche 2</a>
+        <a href="../qcm/qcm2-passe-geologique.html" style="display:block;background:linear-gradient(135deg,rgba(32,36,58,.14),rgba(32,36,58,.14));border:1px solid rgba(58,64,96,.35);border-radius:12px;padding:1.2rem;text-align:center;text-decoration:none;color:#e8eaf0;margin-top:2rem;font-weight:700;transition: color .2s, background-color .2s, border-color .2s, box-shadow .2s, transform .2s, opacity .2s">🎯 Tester mes connaissances — QCM Fiche 2</a>
 
       </main>
       <!-- suite -->

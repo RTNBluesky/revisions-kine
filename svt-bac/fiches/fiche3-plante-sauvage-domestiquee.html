@@ -10,6 +10,9 @@
     <link rel="manifest" href="../../site.webmanifest">
     <meta name="theme-color" content="#0f1117">
     <link rel="stylesheet" href="../../assets/css/acces.css">
+    <link rel="preload" href="../../assets/polices/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../../assets/polices/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../../assets/css/polices.css">
     <link rel="stylesheet" href="../../assets/css/glossaire.css">
     <script src="../../assets/js/acces.js"></script>
     <title>Fiche 3 — De la plante sauvage à la plante domestiquée | SVT Terminale</title>
@@ -25,7 +28,7 @@
   --border: #2a3050; --tag-bg: #161922;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', system-ui, sans-serif; font-size: 15px; line-height: 1.7; }
+body { background: var(--bg); color: var(--text); font-family: var(--police-texte); font-size: 15px; line-height: 1.7; }
 header { background: linear-gradient(135deg, #0f1117 0%, #0f1117 100%); border-bottom: 2px solid var(--accent); padding: 2rem 2.5rem; display: flex; flex-direction: column; gap: 0.5rem; }
 header .tag { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 2px; color: var(--accent); font-weight: 700; }
 header h1 { font-size: 2rem; font-weight: 800; color: #e8eaf0; }
@@ -165,11 +168,11 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
             Conversion d'énergie lumineuse en énergie chimique. Se déroule uniquement dans les <strong>chloroplastes</strong>.
           </div>
 
-          <table>
+          <div class="tdefile"><table>
             <tr><th>Phase</th><th>Localisation dans le chloroplaste</th><th>Réactions</th></tr>
             <tr><td><strong>Phase photochimique</strong> (rapide, dépend de la lumière)</td><td>Membrane des <strong>thylakoïdes</strong> (pigments : chlorophylle a et b, xanthophylles, carotènes)</td><td>Photolyse de l'eau : H₂O → O₂ + H⁺ + e⁻ ; production d'<span class="def" data-terme="atp">ATP</span> et <span class="def" data-terme="nadph">NADPH</span></td></tr>
             <tr><td><strong>Phase chimique / Cycle de Calvin</strong> (lente, indépendante de la lumière)</td><td><strong>Stroma</strong> — enzyme <strong>Rubisco</strong></td><td>Fixation du CO₂ sur le <span class="def" data-terme="rubp">RuBP</span> → production de glucides (triose-phosphate → glucose, amidon)</td></tr>
-          </table>
+          </table></div>
 
           <div class="important">
             La Rubisco fixe le CO₂ atmosphérique dans le stroma. 3 molécules de CO₂ + 3 RuBP (C5) → 6 APG → 6 trioses-phosphate (5 régénèrent le RuBP, 1 = gain net → glucides).
@@ -177,14 +180,14 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
 
           <h3>2.2 Le devenir des produits — métabolites secondaires</h3>
           <p>Les photo-assimilats sont exportés via la sève élaborée vers tous les organes, puis transformés en <strong><span class="def" data-terme="metabolite">métabolites</span> secondaires</strong> assurant diverses fonctions :</p>
-          <table>
+          <div class="tdefile"><table>
             <tr><th>Métabolite</th><th>Rôle</th></tr>
             <tr><td><strong>Cellulose</strong></td><td>Constituant principal de la paroi cellulaire, rigidité</td></tr>
             <tr><td><strong>Lignine</strong></td><td>Imperméabilise les cellules du xylème ; donne le bois aux plantes ligneuses</td></tr>
             <tr><td><strong>Amidon</strong></td><td>Réserve glucidique (tubercules, <span class="def" data-terme="semence">graines</span>)</td></tr>
             <tr><td><strong>Tanins, anthocyanes</strong></td><td>Protection contre les herbivores et parasites</td></tr>
             <tr><td><strong>Molécules odorantes, nectar</strong></td><td>Attraction des pollinisateurs</td></tr>
-          </table>
+          </table></div>
 
           <h4>La paroi cellulaire et la turgescence</h4>
           <p>La <strong>paroi pecto-cellulosique</strong> est rigide mais extensible chez les jeunes cellules. L'élongation cellulaire résulte de 3 processus :</p>
@@ -208,13 +211,13 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
           </ul>
 
           <h4>Adaptations favorisant la fécondation croisée</h4>
-          <table>
+          <div class="tdefile"><table>
             <tr><th>Mécanisme</th><th>Exemple</th><th>Avantage</th></tr>
             <tr><td>Plantes <strong>dioïques</strong> (♂ et ♀ séparés)</td><td>Kiwi, figuier, ortie</td><td>Fécondation croisée obligatoire</td></tr>
             <tr><td>Plantes <strong>monoïques</strong> (fleurs ♂ et ♀ séparées sur même pied)</td><td>Maïs, noisetier</td><td>Favorise la fécondation croisée</td></tr>
             <tr><td><strong>Dichogamie</strong> (décalage temporel de maturation)</td><td>Arum</td><td>Empêche l'autofécondation</td></tr>
             <tr><td><strong>Auto-incompatibilité</strong> (incompatibilité moléculaire)</td><td>Primevères</td><td>Empêche l'autofécondation</td></tr>
-          </table>
+          </table></div>
 
           <h4>Coévolution fleurs-pollinisateurs</h4>
           <div class="card green">
@@ -239,14 +242,14 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
             <div class="label">Définition</div>
             <strong>Reproduction asexuée :</strong> reproduction sans fécondation, à partir d'un individu unique → descendants génétiquement identiques (clones). Repose sur la <strong>totipotence</strong> des cellules végétales.
           </div>
-          <table>
+          <div class="tdefile"><table>
             <tr><th>Organe</th><th>Exemple</th><th>Mécanisme</th></tr>
             <tr><td><strong>Stolon</strong></td><td>Fraisier</td><td>Tige rampante à la surface du sol ; chaque nœud produit une plantule</td></tr>
             <tr><td><strong>Drageon</strong></td><td>Framboisier, lilas</td><td>Stolon souterrain issu des racines</td></tr>
             <tr><td><strong>Tubercule</strong></td><td>Pomme de terre</td><td>Tige souterraine renflée de réserves</td></tr>
             <tr><td><strong>Rhizome</strong></td><td>Iris, gingembre</td><td>Tige souterraine horizontale</td></tr>
             <tr><td><strong><span class="def" data-terme="bulbe_rachidien">Bulbe</span></strong></td><td>Tulipe, oignon</td><td>Tige courte entourée de feuilles charnues</td></tr>
-          </table>
+          </table></div>
           <div class="important">
             La totipotence végétale = toute cellule végétale peut, en théorie, donner une plante entière. C'est ce principe qui est exploité en culture in vitro et en <span class="def" data-terme="transgenese">transgénèse</span> (régénération de plantes transformées).
           </div>
@@ -263,13 +266,13 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
 
           <h3>1.1 Origine et chronologie</h3>
           <p>La domestication des plantes débute il y a environ <strong>10 000 ans</strong> au Néolithique, dans plusieurs foyers indépendants :</p>
-          <table>
+          <div class="tdefile"><table>
             <tr><th>Région</th><th>Date</th><th>Plantes domestiquées</th></tr>
             <tr><td>Croissant Fertile (Moyen-Orient)</td><td>~10 000 ans</td><td>Blé, orge, lentille, pois</td></tr>
             <tr><td>Chine</td><td>~8 000 ans</td><td>Riz, millet</td></tr>
             <tr><td>Méso-Amérique</td><td>~7 000 ans</td><td>Maïs (teosinte), courge, haricot</td></tr>
             <tr><td>Andes</td><td>~5 000 ans</td><td>Pomme de terre, quinoa, tomate</td></tr>
-          </table>
+          </table></div>
 
           <h3>1.2 Le syndrome de domestication</h3>
           <p>Ensemble des modifications phénotypiques communes aux plantes domestiquées par rapport à leurs ancêtres sauvages :</p>
@@ -358,13 +361,13 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
           </ul>
 
           <h4>Exemples d'OGM commercialisés</h4>
-          <table>
+          <div class="tdefile"><table>
             <tr><th>OGM</th><th>Transgène introduit</th><th>Avantage</th></tr>
             <tr><td>Maïs Bt</td><td>Gène de Bacillus thuringiensis (toxine Cry)</td><td>Résistance aux insectes ravageurs</td></tr>
             <tr><td>Soja RR (Roundup Ready)</td><td>Gène EPSPS modifié</td><td>Tolérance au glyphosate (herbicide)</td></tr>
             <tr><td>Riz doré</td><td>Gènes de biosynthèse du bêta-carotène</td><td>Prévention carence en vitamine A</td></tr>
             <tr><td>Papaye arc-en-ciel</td><td>Gène de capside du virus PRSV</td><td>Résistance virale</td></tr>
-          </table>
+          </table></div>
 
           <div class="important">
             En France et en Europe, la culture des OGM est très réglementée. Les débats portent sur la <strong>biosécurité</strong> (résistance des ravageurs, flux de gènes vers les sauvages), les <strong>enjeux économiques</strong> (brevets) et <strong><span class="def" data-terme="ethique">éthiques</span></strong>.
@@ -452,7 +455,7 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
         </section>
 
 
-        <a href="../qcm/qcm3-plante-sauvage-domestiquee.html" style="display:block;background:linear-gradient(135deg,rgba(32,36,58,.14),rgba(32,36,58,.14));border:1px solid rgba(58,64,96,.35);border-radius:12px;padding:1.2rem;text-align:center;text-decoration:none;color:#e8eaf0;margin-top:2rem;font-weight:700;transition:all .2s">🎯 Tester mes connaissances — QCM Fiche 3</a>
+        <a href="../qcm/qcm3-plante-sauvage-domestiquee.html" style="display:block;background:linear-gradient(135deg,rgba(32,36,58,.14),rgba(32,36,58,.14));border:1px solid rgba(58,64,96,.35);border-radius:12px;padding:1.2rem;text-align:center;text-decoration:none;color:#e8eaf0;margin-top:2rem;font-weight:700;transition: color .2s, background-color .2s, border-color .2s, box-shadow .2s, transform .2s, opacity .2s">🎯 Tester mes connaissances — QCM Fiche 3</a>
 
       </main>
       <!-- suite -->

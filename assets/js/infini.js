@@ -44,11 +44,24 @@
     return t;
   }
 
+  /* Une même question peut figurer dans deux QCM de la matière (un QCM
+     « mélangé » reprend ceux des cours) : dans le quiz infini, elle ne
+     doit sortir qu'une fois par tour. On garde la première rencontrée. */
+  function sansDoublons(liste) {
+    var vu = {};
+    return liste.filter(function (q) {
+      var cle = q.q + '\u0001' + q.o.slice().sort().join('\u0001');
+      if (vu[cle]) return false;
+      vu[cle] = true;
+      return true;
+    });
+  }
+
   function demarrer(banque) {
     var racine = document.getElementById('infini');
     if (!racine) return;
 
-    var questions = banque.questions || [];
+    var questions = sansDoublons(banque.questions || []);
     var sources = banque.sources || [];
     if (!questions.length) {
       racine.appendChild(el('p', 'infini-vide', 'Aucune question pour cette matière.'));

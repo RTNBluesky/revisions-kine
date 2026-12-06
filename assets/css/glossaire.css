@@ -6,21 +6,21 @@
    elles-mêmes vivent dans assets/js/glossaire.js, en un seul exemplaire.
    ------------------------------------------------------------------ */
 
-.def {
+.def[data-terme] {
   border-bottom: 1px dotted var(--accent-4, #ff8fa3);
   cursor: help;
   color: inherit;
   transition: background 0.15s, border-color 0.15s;
   border-radius: 2px;
 }
-.def:hover,
-.def:focus-visible,
+.def[data-terme]:hover,
+.def[data-terme]:focus-visible,
 .def[aria-expanded="true"] {
   background: var(--accent-soft, rgba(var(--accent-rgb, 255,107,157), 0.12));
   border-bottom-color: var(--accent, #ff6b9d);
   outline: none;
 }
-.def:focus-visible { box-shadow: 0 0 0 2px var(--accent-soft-2, rgba(var(--accent-rgb, 255,107,157), 0.20)); }
+.def[data-terme]:focus-visible { box-shadow: 0 0 0 2px var(--accent-soft-2, rgba(var(--accent-rgb, 255,107,157), 0.20)); }
 
 /* ---- l'infobulle ---- */
 #glo-bulle {
@@ -32,7 +32,7 @@
   background: #1a1d2a;
   border: 1px solid var(--accent-soft-2, rgba(var(--accent-rgb, 255,107,157), 0.20));
   box-shadow: 0 14px 40px rgba(0, 0, 0, 0.55);
-  font-family: 'Source Sans 3', -apple-system, system-ui, sans-serif;
+  font-family: var(--police-texte);
   font-size: 13.5px;
   line-height: 1.5;
   color: #c9d0e0;

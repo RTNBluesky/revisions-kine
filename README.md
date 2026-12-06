@@ -33,6 +33,7 @@ indigo pour SVT** — pour distinguer d'un coup d'œil le cursus kiné du bac.
 │   │   ├── module.css                ← pages d'accueil de module (onglets, cartes)
 │   │   ├── acces.css                 ← écran d'accès
 │   │   ├── glossaire.css             ← soulignement et infobulle
+│   │   ├── polices.css               ← les deux polices du site et leurs variables
 │   │   └── modules/                  ← 23 feuilles spécifiques à un module
 │   └── js/
 │       ├── quiz.js                   ← moteur de quiz, exemplaire unique K1/K2/SVT
@@ -160,7 +161,7 @@ Quatre matières : cardio-respiratoire, EAIF III, musculo-squelettique (S1) et n
 ## Stack technique
 
 - HTML/CSS/JS statique (zéro build, déployable tel quel)
-- **Un seul moteur de QCM pour tout le site** : `assets/js/quiz.js`, identique au fichier près en K1 et en K2. Chaque page déclare `window.QUIZ = {titre, fiche, questions:[…]}` puis appelle `demarrerQuiz()`.
+- **Un seul moteur de QCM pour tout le site** : `assets/js/quiz.js`, identique au fichier près en K1 et en K2. Chaque page déclare `window.QUIZ = {titre, fiche, questions:[…]}` puis appelle `demarrerQuiz()`. Le plus souvent, la page ne recopie pas ses questions : elle charge la banque de son module (`assets/banque/…js`, la même que le quiz infini) et ne donne que `source`, le chemin de son quiz dans cette banque. Seules les 9 stations pratiques gardent leurs questions dans la page.
   - une question : `{ q, o: […], r, e }` — `o` accepte un nombre libre de propositions ;
   - `r` est un **nombre** → une seule bonne réponse, boutons radio ;
   - `r` est un **tableau** → plusieurs bonnes réponses, cases à cocher et bouton « Valider » (408 questions du site sont dans ce cas) ;
@@ -172,9 +173,9 @@ Quatre matières : cardio-respiratoire, EAIF III, musculo-squelettique (S1) et n
   - `assets/css/chrome.css` — la navigation commune (bouton retour, bascule Fiche ⇄ QCM, fil d'Ariane, pied de page) ; importée par `style.css`, et chargée seule par les fiches qui gardent leur propre mise en page ;
   - `assets/css/module.css` — index de module (hero, cartes de statistiques, onglets) ;
   - `assets/css/hub.css` — pages de regroupement (accueil, année, semestre).
-- **Une seule palette, deux accents** : fonds `#0f1117 → #20243a` et textes `#e8eaf0 / #9aa3b8 / #6a7388` partout ; accents **roses** `#ff6b9d · #ff5c6b · #f472b6 · #ff8fa3` en K1/K2 et **indigo** `#7c6cf5 · #6366f1 · #8b7cf8 · #a5a0ff` en SVT. Le vert `#3dd68c` (« correct ») et le rouge `#ff5c6b` (« faux ») sont identiques dans les deux thèmes : une mauvaise réponse doit rester rouge quel que soit l'habillage.
+- **Une seule palette, deux accents** : fonds `#0f1117 → #20243a` et textes `#e8eaf0 / #9aa3b8 / #7a8398` partout ; accents **roses** `#ff6b9d · #ff5c6b · #f472b6 · #ff8fa3` en K1/K2 et **indigo** `#7c6cf5 · #6366f1 · #8b7cf8 · #a5a0ff` en SVT. Le vert `#3dd68c` (« correct ») et le rouge `#ff5c6b` (« faux ») sont identiques dans les deux thèmes : une mauvaise réponse doit rester rouge quel que soit l'habillage.
 - Les feuilles de `svt-bac/assets/` sont **le même code** que celles de `annee-1/assets/` : seules les déclarations d'accent diffèrent.
-- Polices Google Fonts : Playfair Display (titres) + Source Sans 3 (texte)
+- Polices auto-hébergées (`assets/polices/`, licence OFL) : Playfair Display (titres) + Source Sans 3 (texte), déclarées dans `assets/css/polices.css` avec les variables `--police-titre` et `--police-texte`. Aucun appel à Google Fonts.
 
 ## Glossaire
 
@@ -184,7 +185,7 @@ vit en un seul exemplaire dans `assets/js/glossaire.js` : le corriger une fois l
 Dans les fiches, un terme repéré est écrit `<span class="def" data-terme="cle">mot</span>` ;
 le script pose le soulignement pointillé, l'infobulle, l'accès clavier et un repli `title`
 si le JavaScript est bloqué. La page `glossaire.html`, à la racine, lit le même dictionnaire
-et ajoute la recherche et le filtre par domaine.
+et ajoute la recherche et le filtre par domaine : ses tableaux sont dessinés au chargement à partir de ce dictionnaire et d'une courte liste (`GLO_OU`, l'ordre des termes et la fiche où chacun sert), au lieu d'en recopier les définitions.
 
 **Ajouter un terme** — l'écrire dans le dictionnaire, puis marquer sa première occurrence
 dans les fiches concernées. Une seule occurrence par fiche : au-delà, le texte devient illisible.

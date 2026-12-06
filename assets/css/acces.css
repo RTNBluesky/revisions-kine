@@ -25,7 +25,7 @@ html.verrouille { overflow: hidden; }
   background-image:
     radial-gradient(900px 500px at 20% -10%, rgba(var(--accent-2-rgb, 255,92,107), 0.16), transparent 60%),
     radial-gradient(800px 500px at 90% 110%, rgba(var(--accent-rgb, 255,107,157), 0.13), transparent 60%);
-  font-family: 'Source Sans 3', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  font-family: var(--police-texte);
   color: #e8eaf0;
 }
 
@@ -140,7 +140,7 @@ html.verrouille { overflow: hidden; }
 }
 
 #acces-ecran h1 {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--police-titre);
   font-size: 1.5rem;
   font-weight: 800;
   letter-spacing: -0.4px;
@@ -169,7 +169,7 @@ html.verrouille { overflow: hidden; }
   text-align: center;
   transition: border-color 0.18s, box-shadow 0.18s;
 }
-#acces-ecran input[type="password"]::placeholder { color: #6a7388; letter-spacing: normal; }
+#acces-ecran input[type="password"]::placeholder { color: #7a8398; letter-spacing: normal; }
 #acces-ecran input[type="password"]:focus {
   outline: none;
   border-color: var(--accent, #ff6b9d);
@@ -205,7 +205,7 @@ html.verrouille { overflow: hidden; }
   border-top: 1px solid rgba(255, 255, 255, 0.08);
   font-size: 0.74rem;
   line-height: 1.5;
-  color: #6a7388;
+  color: #7a8398;
 }
 
 #acces-ecran .acces-secousse { animation: acces-secousse 0.32s; }

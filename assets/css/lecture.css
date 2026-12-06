@@ -142,3 +142,6 @@ p.formule.vu .fleche { animation: lecture-pas 0.9s ease 0.35s 1; }
   }
   html.lecture-prete ol.etapes.deroule > li::after { transform: none !important; }
 }
+
+/* tableau plus large que l'écran : il défile seul, la page ne déborde plus */
+.tdefile { overflow-x: auto; max-width: 100%; -webkit-overflow-scrolling: touch; }

@@ -10,6 +10,9 @@
     <link rel="manifest" href="../../site.webmanifest">
     <meta name="theme-color" content="#0f1117">
     <link rel="stylesheet" href="../../assets/css/acces.css">
+    <link rel="preload" href="../../assets/polices/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../../assets/polices/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../../assets/css/polices.css">
     <link rel="stylesheet" href="../../assets/css/glossaire.css">
     <script src="../../assets/js/acces.js"></script>
     <title>Fiche 7 — Comportements et stress | SVT Terminale</title>
@@ -25,7 +28,7 @@
   --border: #2a3050; --tag-bg: #161922;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', system-ui, sans-serif; font-size: 15px; line-height: 1.7; }
+body { background: var(--bg); color: var(--text); font-family: var(--police-texte); font-size: 15px; line-height: 1.7; }
 header { background: linear-gradient(135deg, #0f1117 0%, #0f1117 100%); border-bottom: 2px solid var(--accent); padding: 2rem 2.5rem; display: flex; flex-direction: column; gap: 0.5rem; }
 header .tag { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 2px; color: var(--accent); font-weight: 700; }
 header h1 { font-size: 2rem; font-weight: 800; color: #e8eaf0; }
@@ -180,12 +183,12 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
         <section id="phases">
           <h2>2.5 Les 3 phases de la réponse au stress (Selye)</h2>
 
-          <table>
+          <div class="tdefile"><table>
             <tr><th>Phase</th><th>Délai</th><th>Médiateur principal</th><th>Durée</th><th>Description</th></tr>
             <tr><td><strong>1. Alarme</strong></td><td>Secondes</td><td>Adrénaline (médullo-surrénale)</td><td>Minutes</td><td>Réponse rapide : système sympathique → cellules chromaffines → adrénaline → ↑ <span class="def" data-terme="fc">FC</span>, ↑ glycémie, ↑ fréquence ventilatoire</td></tr>
             <tr><td><strong>2. Résistance</strong></td><td>Minutes</td><td>Cortisol (cortex surrénalien)</td><td>Heures</td><td>Axe HHC activé : CRH → ACTH → cortisol. Mobilisation des réserves énergétiques, <span class="def" data-terme="immunodepression">immunosuppression</span> adaptative</td></tr>
             <tr><td><strong>3. Résilience</strong></td><td>Heures</td><td>Rétrocontrôle négatif du cortisol</td><td>Variable</td><td>Retour à l'<span class="def" data-terme="homeostasie">homéostasie</span> grâce au rétrocontrôle négatif. Si stress prolongé → dérèglement → stress chronique</td></tr>
-          </table>
+          </table></div>
 
           <div class="def-box">
             <div class="label">Résilience (biologique)</div>
@@ -247,7 +250,7 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
           </div>
 
           <h3>4.1 Effets de l'adrénaline : réponse « fight or flight »</h3>
-          <table>
+          <div class="tdefile"><table>
             <tr><th>Organe cible</th><th>Effet</th><th>Avantage adaptatif</th></tr>
             <tr><td>Cœur</td><td>↑ FC et force de contraction</td><td>↑ Débit cardiaque → O₂ aux muscles</td></tr>
             <tr><td>Poumons</td><td><span class="def" data-terme="bronchodilatation">Bronchodilatation</span></td><td>↑ Apport en O₂</td></tr>
@@ -255,7 +258,7 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
             <tr><td>Vaisseaux musculaires</td><td><span class="def" data-terme="vasodilatation">Vasodilatation</span></td><td>↑ Apport sanguin aux muscles</td></tr>
             <tr><td>Peau, intestin</td><td><span class="def" data-terme="vasoconstriction">Vasoconstriction</span></td><td>Déviation du sang vers muscles</td></tr>
             <tr><td>Pupilles</td><td>Dilatation (mydriase)</td><td>↑ Champ visuel</td></tr>
-          </table>
+          </table></div>
 
           <h3>4.2 Noradrénaline</h3>
           <p>Agit principalement comme <strong><span class="def" data-terme="neurotransmetteur">neurotransmetteur</span></strong> du système nerveux sympathique (terminaisons nerveuses) mais aussi comme hormone (médullosurrénale). Effets similaires à l'adrénaline, avec plus de vasoconstriction.</p>
@@ -403,13 +406,13 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
 
           <h3>5.5.1 Variabilité interindividuelle face au stress</h3>
           <p>Tous les individus ne réagissent pas de la même façon face à un même stresseur. Cette variabilité dépend de facteurs génétiques, développementaux et psychosociaux. Les <strong>expériences de Weiss</strong> (1972, rats) ont montré :</p>
-          <table>
+          <div class="tdefile"><table>
             <tr><th>Facteur étudié</th><th>Résultat</th></tr>
             <tr><td>Contrôle de la situation</td><td>↓ Stress si le rat peut contrôler les chocs (moins de lésions gastriques)</td></tr>
             <tr><td>Prédictibilité</td><td>Un signal d'alerte préalable ↓ l'impact du stresseur</td></tr>
             <tr><td><span class="def" data-terme="retroaction">Rétroaction</span> pertinente</td><td>Connaître le résultat de ses actions ↓ le stress</td></tr>
             <tr><td>Rétroaction négative</td><td>Règles du jeu qui changent → stress amplifié</td></tr>
-          </table>
+          </table></div>
 
           <div class="def-box">
             <div class="label">Remèdes de Bach — étude contrôlée (Walach et al., 2001)</div>
@@ -451,11 +454,11 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
 
           <p>L'<strong>immunomarquage</strong> (technique utilisant des <span class="def" data-terme="anticorps">anticorps</span> de synthèse) permet de localiser l'expression des gènes PNMT et CYP11A1 dans les tissus surrénaliens. Cela confirme quelle hormone (adrénaline ou cortisol) est responsable des symptômes. La base de données <em>Human Protein Atlas</em> (proteinatlas.org) répertorie les profils d'expression des protéines dans 44 types de tissus humains.</p>
 
-          <table>
+          <div class="tdefile"><table>
             <tr><th>Gène</th><th>Protéine codée</th><th>Tissu d'expression</th><th>Hormone produite</th></tr>
             <tr><td>PNMT</td><td>Phényléthanolamine N-méthyltransférase</td><td>Médullo-surrénale (cellules chromaffines)</td><td>Adrénaline</td></tr>
             <tr><td>CYP11A1</td><td>Cytochrome P450 cholesterol side-chain cleavage</td><td>Corticosurrénale (zone fasciculée)</td><td>Cortisol</td></tr>
-          </table>
+          </table></div>
 
           <div class="important">
             Dans le phéochromocytome, le gène PNMT est surexprimé dans le tissu tumoral médullaire → hypersécrétion d'adrénaline → troubles du rythme cardiaque. Le cortisol (gène CYP11A1) n'est pas en cause dans ce cas.
@@ -550,7 +553,7 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
         </section>
 
 
-        <a href="../qcm/qcm7-comportements-stress.html" style="display:block;background:linear-gradient(135deg,rgba(32,36,58,.14),rgba(32,36,58,.14));border:1px solid rgba(58,64,96,.35);border-radius:12px;padding:1.2rem;text-align:center;text-decoration:none;color:#e8eaf0;margin-top:2rem;font-weight:700;transition:all .2s">🎯 Tester mes connaissances — QCM Fiche 7</a>
+        <a href="../qcm/qcm7-comportements-stress.html" style="display:block;background:linear-gradient(135deg,rgba(32,36,58,.14),rgba(32,36,58,.14));border:1px solid rgba(58,64,96,.35);border-radius:12px;padding:1.2rem;text-align:center;text-decoration:none;color:#e8eaf0;margin-top:2rem;font-weight:700;transition: color .2s, background-color .2s, border-color .2s, box-shadow .2s, transform .2s, opacity .2s">🎯 Tester mes connaissances — QCM Fiche 7</a>
 
       </main>
       <!-- suite -->

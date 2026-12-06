@@ -10,6 +10,9 @@
     <link rel="manifest" href="../../site.webmanifest">
     <meta name="theme-color" content="#0f1117">
     <link rel="stylesheet" href="../../assets/css/acces.css">
+    <link rel="preload" href="../../assets/polices/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../../assets/polices/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../../assets/css/polices.css">
     <link rel="stylesheet" href="../../assets/css/glossaire.css">
     <script src="../../assets/js/acces.js"></script>
     <title>Fiche 4 — Les climats de la Terre | SVT Terminale</title>
@@ -24,7 +27,7 @@
   --border: #2a3050; --tag-bg: #161922;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', system-ui, sans-serif; font-size: 15px; line-height: 1.7; }
+body { background: var(--bg); color: var(--text); font-family: var(--police-texte); font-size: 15px; line-height: 1.7; }
 header { background: linear-gradient(135deg, #0f1117 0%, #0f1117 100%); border-bottom: 2px solid var(--accent); padding: 2rem 2.5rem; display: flex; flex-direction: column; gap: 0.5rem; }
 header .tag { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 2px; color: var(--accent); font-weight: 700; }
 header h1 { font-size: 2rem; font-weight: 800; color: #e8eaf0; }
@@ -110,7 +113,7 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
           <h2>1. Reconstituer les paléoclimats</h2>
 
           <h3>1.1 Les marqueurs climatiques (proxies)</h3>
-          <table>
+          <div class="tdefile"><table>
             <tr><th>Marqueur (proxy)</th><th>Source</th><th>Information obtenue</th></tr>
             <tr><td>Rapport ¹⁸O/¹⁶O (δ¹⁸O)</td><td>Foraminifères, glaces</td><td>T° <span class="def" data-terme="oceanique">océanique</span>, volume des glaces</td></tr>
             <tr><td>Bulles d'air dans glaces (carottes)</td><td>Calotte antarctique, Groenland</td><td>Composition de l'atmosphère (CO₂, CH₄) jusqu'à 800 000 ans</td></tr>
@@ -119,7 +122,7 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
             <tr><td>Cernes des arbres</td><td>Troncs <span class="def" data-terme="fossile">fossiles</span> ou récents</td><td>Température et humidité annuelles</td></tr>
             <tr><td>Coraux (squelette)</td><td>Récifs tropicaux</td><td>T° eau, précipitations, pH</td></tr>
             <tr><td>Niveau des mers</td><td>Sédiments côtiers, coraux</td><td>Volume des glaces continentales</td></tr>
-          </table>
+          </table></div>
 
           <div class="def-box">
             <div class="label">Principe du δ¹⁸O — attention à l'interprétation !</div>
@@ -134,14 +137,14 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
             <strong>Principe d'actualisme :</strong> les lois régissant les phénomènes géologiques actuels étaient également valables dans le passé. On lit le passé à partir des processus connus dans le présent.
           </div>
           <p>Les <strong>glaciers façonnent les paysages</strong> de façon caractéristique. Les traces laissées par d'anciens glaciers permettent de reconstituer leur extension passée :</p>
-          <table>
+          <div class="tdefile"><table>
             <tr><th>Indice sédimentaire</th><th>Description</th><th>Information fournie</th></tr>
             <tr><td><strong>Vallées en U</strong></td><td>Vallée à fond plat, creusée par un glacier</td><td>Présence d'un ancien glacier (vs vallée en V = eau)</td></tr>
             <tr><td><strong>Moraines</strong></td><td>Amas de roches déposés sur les bords, le fond ou le front d'un glacier</td><td>Extension maximale du glacier</td></tr>
             <tr><td><strong>Blocs erratiques</strong></td><td>Blocs rocheux transportés loin de leur origine par un glacier</td><td>Trajectoire du glacier, nature des roches sources</td></tr>
             <tr><td><strong>Stries glaciaires</strong></td><td>Rayures sur les roches créées par le déplacement du glacier</td><td>Direction du mouvement glaciaire</td></tr>
             <tr><td><strong>Tillites</strong></td><td>Dépôts sédimentaires laissés par d'anciens glaciers</td><td>Présence de glaciations anciennes (ex. glaciation du Carbonifère)</td></tr>
-          </table>
+          </table></div>
           <div class="important">
             Il y a 20 000 ans (maximum glaciaire), le nord de l'Europe et les Alpes étaient sous une épaisse calotte glaciaire, et le niveau marin était inférieur de <strong>120 m</strong> au niveau actuel.
           </div>
@@ -162,12 +165,12 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
           <h3>2.1 Les paramètres orbitaux (cycles de Milankovitch)</h3>
           <p>Les variations de l'orbite terrestre autour du Soleil modifient la quantité d'énergie reçue (insolation) et déclenchent les cycles glaciaires-interglaciaires :</p>
 
-          <table>
+          <div class="tdefile"><table>
             <tr><th>Paramètre</th><th>Période</th><th>Effet</th></tr>
             <tr><td>Excentricité de l'orbite</td><td>~100 000 ans</td><td>Varie la forme de l'ellipse (plus ou moins ronde)</td></tr>
             <tr><td>Obliquité (inclinaison axiale)</td><td>~41 000 ans</td><td>Varie entre 22,1° et 24,5° → intensité des saisons</td></tr>
             <tr><td>Précession des équinoxes</td><td>~23 000 ans</td><td>Modification lente de la direction de l'axe de rotation → saisons plus ou moins longues selon l'hémisphère</td></tr>
-          </table>
+          </table></div>
 
           <h3>2.2 Les rétroactions climatiques — amplificateurs du signal orbital</h3>
           <div class="def-box">
@@ -175,13 +178,13 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
             <strong><span class="def" data-terme="retroaction">Rétroaction</span> (<span class="def" data-terme="feedback">feedback</span>) :</strong> mécanisme par lequel une variation initiale du climat déclenche un processus qui <em>amplifie</em> (rétroaction positive) ou <em>atténue</em> (rétroaction négative) cette variation.
           </div>
           <p>Les variations orbitales de <span class="def" data-terme="milankovitch">Milankovitch</span> ne suffisent pas à elles seules à expliquer l'ampleur des glaciations. Elles sont amplifiées par des <strong>rétroactions positives</strong> :</p>
-          <table>
+          <div class="tdefile"><table>
             <tr><th>Rétroaction</th><th>Mécanisme</th><th>Sens</th></tr>
             <tr><td><strong>Albédo-glaces</strong></td><td>Refroidissement → extension des glaces → plus de réflexion solaire → amplification du refroidissement</td><td>Positive (amplifie)</td></tr>
             <tr><td><strong>Vapeur d'eau</strong></td><td>Réchauffement → plus d'évaporation → plus de vapeur d'eau (<span class="def" data-terme="ges">GES</span>) → amplification du réchauffement</td><td>Positive (amplifie)</td></tr>
             <tr><td><strong>Solubilité du CO₂</strong></td><td>Refroidissement → océans plus froids → dissolvent plus de CO₂ → moins de CO₂ atmosphérique → amplification du refroidissement</td><td>Positive (amplifie)</td></tr>
             <tr><td><strong>Pergélisol (<span class="def" data-terme="permafrost">permafrost</span>)</strong></td><td>Réchauffement → dégel du pergélisol → libération de CH₄ et CO₂ → amplification du réchauffement</td><td>Positive (amplifie)</td></tr>
-          </table>
+          </table></div>
           <div class="important">
             Les rétroactions positives expliquent pourquoi de légères variations orbitales peuvent déclencher des glaciations ou des déglaciations majeures. Elles sont aussi au cœur des craintes actuelles : le dégel du pergélisol pourrait libérer des quantités massives de CH₄, accélérant le réchauffement <span class="def" data-terme="anthropique">anthropique</span>.
           </div>
@@ -216,7 +219,7 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
           </div>
 
           <h3>3.1 Les gaz à effet de serre (GES)</h3>
-          <table>
+          <div class="tdefile"><table>
             <tr><th>Gaz</th><th>Formule</th><th>Origine naturelle</th><th>Origine anthropique</th><th><span class="def" data-terme="prg">PRG</span> (sur 100 ans)</th></tr>
             <tr><td>Vapeur d'eau</td><td>H₂O</td><td>Évaporation</td><td>Faible</td><td></td></tr>
             <tr><td>Dioxyde de carbone</td><td>CO₂</td><td>Respiration, volcans</td><td>Combustibles fossiles, déforestation</td><td>1 (référence)</td></tr>
@@ -224,7 +227,7 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
             <tr><td>Protoxyde d'azote</td><td>N₂O</td><td>Sols, océans</td><td>Agriculture (engrais)</td><td>265</td></tr>
             <tr><td>Ozone troposphérique</td><td>O₃</td><td>Naturel</td><td>Smog, transport</td><td></td></tr>
             <tr><td><span class="def" data-terme="hfc">HFC</span> / CFC</td><td></td><td>Aucune</td><td>Réfrigérants, aérosols</td><td>Jusqu'à 22 800</td></tr>
-          </table>
+          </table></div>
 
           <h3>3.2 Le bilan radiatif de la Terre</h3>
           <div class="schema-box">
@@ -301,12 +304,12 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
           </ul>
 
           <h3>4.3 Les scénarios du GIEC (SSP)</h3>
-          <table>
+          <div class="tdefile"><table>
             <tr><th>Scénario</th><th>Émissions</th><th>Réchauffement estimé 2100</th></tr>
             <tr><td><span class="def" data-terme="ssp_giec">SSP1-1.9</span></td><td>Très faibles (neutralité carbone ~2050)</td><td>+1,0°C à +1,8°C</td></tr>
             <tr><td>SSP2-4.5</td><td>Intermédiaires</td><td>+2,1°C à +3,5°C</td></tr>
             <tr><td>SSP5-8.5</td><td>Très élevées (« business as usual »)</td><td>+3,3°C à +5,7°C</td></tr>
-          </table>
+          </table></div>
 
           <h3>4.4 Solutions et leviers d'action</h3>
           <ul>
@@ -353,7 +356,7 @@ footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8r
           </div>
         </section>
 
-        <a href="../qcm/qcm4-climats-terre.html" style="display:block;background:linear-gradient(135deg,rgba(32,36,58,.14),rgba(32,36,58,.14));border:1px solid rgba(58,64,96,.35);border-radius:12px;padding:1.2rem;text-align:center;text-decoration:none;color:#e8eaf0;margin-top:2rem;font-weight:700;transition:all .2s">🎯 Tester mes connaissances — QCM Fiche 4</a>
+        <a href="../qcm/qcm4-climats-terre.html" style="display:block;background:linear-gradient(135deg,rgba(32,36,58,.14),rgba(32,36,58,.14));border:1px solid rgba(58,64,96,.35);border-radius:12px;padding:1.2rem;text-align:center;text-decoration:none;color:#e8eaf0;margin-top:2rem;font-weight:700;transition: color .2s, background-color .2s, border-color .2s, box-shadow .2s, transform .2s, opacity .2s">🎯 Tester mes connaissances — QCM Fiche 4</a>
 
       </main>
       <!-- suite -->

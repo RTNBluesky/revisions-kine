@@ -10770,22 +10770,22 @@ window.GLOSSAIRE = {
   }
 
   document.addEventListener('mouseover', function (ev) {
-    var c = ev.target.closest && ev.target.closest('.def');
+    var c = ev.target.closest && ev.target.closest('.def[data-terme]');
     if (c) { clearTimeout(minuterie); minuterie = setTimeout(function () { montrer(c); }, 90); }
   });
   document.addEventListener('mouseout', function (ev) {
-    var c = ev.target.closest && ev.target.closest('.def');
+    var c = ev.target.closest && ev.target.closest('.def[data-terme]');
     if (c) { clearTimeout(minuterie); minuterie = setTimeout(cacher, 140); }
   });
   document.addEventListener('focusin', function (ev) {
-    var c = ev.target.closest && ev.target.closest('.def');
+    var c = ev.target.closest && ev.target.closest('.def[data-terme]');
     if (c) montrer(c);
   });
   document.addEventListener('focusout', cacher);
 
   /* au toucher : un tap ouvre, un tap ailleurs ferme */
   document.addEventListener('click', function (ev) {
-    var c = ev.target.closest && ev.target.closest('.def');
+    var c = ev.target.closest && ev.target.closest('.def[data-terme]');
     if (c) { ev.preventDefault(); (actif === c) ? cacher() : montrer(c); }
     else if (actif) cacher();
   });

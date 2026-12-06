@@ -2,6 +2,11 @@
    Chaque page de quiz définit QUIZ = { titre, fiche, questions: [...] }
    puis appelle demarrerQuiz().
 
+   Le plus souvent, la page ne recopie pas ses questions : elle charge la
+   banque de son module (assets/banque/….js, la même que le quiz infini) et
+   donne seulement QUIZ.source, le chemin de son quiz dans cette banque.
+   Les questions sont alors reprises de la banque, dans le même ordre.
+
    Une question : { q, o: [...], r, e }
    - o : les propositions, en nombre libre
    - r : l'indice de la bonne réponse (nombre)  → une seule réponse, boutons radio
@@ -49,8 +54,23 @@
     catch (e) { /* le choix ne sera pas mémorisé, le quiz fonctionne quand même */ }
   }
 
+  /* QUIZ.source → les questions de ce quiz dans window.BANQUE_INFINI,
+     sans le champ « s » (l'indice de la source), qui ne sert qu'au quiz infini */
+  function depuisLaBanque(data) {
+    var b = window.BANQUE_INFINI;
+    if (!data || data.questions || !data.source || !b || !b.sources || !b.questions) return;
+    var garde = {};
+    b.sources.forEach(function (s, i) { if (s.q === data.source) garde[i] = true; });
+    data.questions = b.questions.filter(function (q) { return garde[q.s]; }).map(function (q) {
+      var c = {};
+      for (var k in q) if (k !== "s" && Object.prototype.hasOwnProperty.call(q, k)) c[k] = q[k];
+      return c;
+    });
+  }
+
   window.demarrerQuiz = function () {
     var data = window.QUIZ;
+    depuisLaBanque(data);
     var root = document.getElementById("quiz");
     if (!root) return;
     /* les questions sont posées dans la page par un <script> : si ce bloc

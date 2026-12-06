@@ -10,6 +10,9 @@
     <link rel="manifest" href="../../site.webmanifest">
     <meta name="theme-color" content="#0f1117">
     <link rel="stylesheet" href="../../assets/css/acces.css">
+    <link rel="preload" href="../../assets/polices/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../../assets/polices/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../../assets/css/polices.css">
     <link rel="stylesheet" href="../../assets/css/glossaire.css">
     <script src="../../assets/js/acces.js"></script>
     <title>Fiche 10 — Glycémie et diabètes | SVT Terminale</title>
@@ -21,10 +24,10 @@
 :root {
   --bg:#0f1117;--bg2:#0f1117;--bg3:#0f1117;--bg4:#161922;
   --orange:var(--accent-4, #ff8fa3);--blue:var(--accent-2, #ff5c6b);--green:#3dd68c;--yellow:var(--accent-4, #ff8fa3);--purple:var(--accent-3, #f472b6);--red:#ff5c6b;
-  --text:#e8eaf0;--muted:#6a7388;--border:#2a3050;
+  --text:#e8eaf0;--muted:#7a8398;--border:#2a3050;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--text);font-family:'Segoe UI',system-ui,sans-serif;font-size:15px;line-height:1.75}
+body{background:var(--bg);color:var(--text);font-family:var(--police-texte);font-size:15px;line-height:1.75}
 
 header{background:linear-gradient(135deg,#0f1117 0%,#0f1117 100%);border-bottom:3px solid var(--orange);padding:2rem 2.5rem 1.6rem}
 header .breadcrumb{font-size:.72rem;text-transform:uppercase;letter-spacing:2.5px;color:var(--orange);font-weight:700;margin-bottom:.4rem}
@@ -32,8 +35,8 @@ header h1{font-size:1.7rem;font-weight:800;color:#e8eaf0;line-height:1.3}
 header .pills{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem}
 header .pill{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:.2rem .8rem;font-size:.78rem;color:var(--muted)}
 
-nav{background:var(--bg2);border-bottom:1px solid var(--border);padding:.65rem 2.5rem;display:flex;gap:.45rem;flex-wrap:wrap;position:sticky;top:0;z-index:100}
-nav a{color:var(--muted);text-decoration:none;font-size:.78rem;padding:.25rem .75rem;border-radius:16px;background:var(--bg3);border:1px solid transparent;transition:all .15s}
+nav{background:var(--bg2);border-bottom:1px solid var(--border);padding:.65rem 2.5rem;display:flex;gap:.45rem;flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none;font-size:.78rem;padding:.25rem .75rem;border-radius:16px;background:var(--bg3);border:1px solid transparent;transition: color .15s, background-color .15s, border-color .15s, box-shadow .15s, transform .15s, opacity .15s}
 nav a:hover{color:var(--orange);border-color:var(--orange);background:rgba(32,36,58,.08)}
 nav .back{background:rgba(32,36,58,.1);color:var(--purple);border-color:rgba(58,64,96,.3)}
 
@@ -61,9 +64,9 @@ li{margin-bottom:.25rem}
 .card.p{border-left:4px solid var(--purple)}
 .card.r{border-left:4px solid var(--red)}
 
-.def{background:#0f1117;border:1px solid #2a3050;border-radius:8px;padding:.85rem 1.1rem;margin:.5rem 0 .9rem}
-.def .lbl{font-size:.68rem;text-transform:uppercase;letter-spacing:1.5px;color:var(--blue);font-weight:700;margin-bottom:.25rem}
-.def strong{color:var(--green)}
+div.def{background:#0f1117;border:1px solid #2a3050;border-radius:8px;padding:.85rem 1.1rem;margin:.5rem 0 .9rem}
+div.def .lbl{font-size:.68rem;text-transform:uppercase;letter-spacing:1.5px;color:var(--blue);font-weight:700;margin-bottom:.25rem}
+div.def strong{color:var(--green)}
 
 .warn{background:#0f1117;border:1px solid rgba(58,64,96,.4);border-radius:8px;padding:.8rem 1rem .8rem 1.2rem;margin:.8rem 0;color:var(--accent-4, #ff8fa3);font-size:.88rem;position:relative;padding-left:2.4rem}
 .warn::before{content:"⚠";position:absolute;left:.7rem;top:.8rem;font-size:1rem}
@@ -88,7 +91,7 @@ td{padding:.55rem .8rem;border-top:1px solid var(--border);vertical-align:top}
 .kw.o{color:var(--orange);border-color:rgba(58,64,96,.4)}
 .kw.r{color:var(--red);border-color:rgba(58,64,96,.4)}
 
-.qcm-link{display:block;background:linear-gradient(135deg,rgba(32,36,58,.12),rgba(32,36,58,.12));border:1px solid rgba(58,64,96,.3);border-radius:12px;padding:1.2rem;text-align:center;text-decoration:none;color:#e8eaf0;margin-top:2rem;font-weight:700;transition:all .2s}
+.qcm-link{display:block;background:linear-gradient(135deg,rgba(32,36,58,.12),rgba(32,36,58,.12));border:1px solid rgba(58,64,96,.3);border-radius:12px;padding:1.2rem;text-align:center;text-decoration:none;color:#e8eaf0;margin-top:2rem;font-weight:700;transition: color .2s, background-color .2s, border-color .2s, box-shadow .2s, transform .2s, opacity .2s}
 .qcm-link:hover{background:linear-gradient(135deg,rgba(32,36,58,.2),rgba(32,36,58,.2));transform:translateY(-2px)}
 
 footer{text-align:center;padding:2rem;color:var(--muted);font-size:.78rem;border-top:1px solid var(--border);margin-top:2rem}
@@ -277,7 +280,7 @@ footer{text-align:center;padding:2rem;color:var(--muted);font-size:.78rem;border
           </ul>
 
           <h3>Type 1 vs Type 2</h3>
-          <table>
+          <div class="tdefile"><table>
             <tr><th></th><th>Diabète de type 1</th><th>Diabète de type 2</th></tr>
             <tr><td><strong>Fréquence</strong></td><td>~ 10 %</td><td>~ 90 %</td></tr>
             <tr><td><strong>Âge typique</strong></td><td>Enfant, jeune adulte</td><td>Adulte &gt; 40 ans (mais s'abaisse)</td></tr>
@@ -285,7 +288,7 @@ footer{text-align:center;padding:2rem;color:var(--muted);font-size:.78rem;border
             <tr><td><strong>Insuline produite</strong></td><td>Quasi nulle</td><td>Normale ou élevée au début, puis diminue</td></tr>
             <tr><td><strong>Facteurs</strong></td><td>Génétique + déclencheur viral suspecté</td><td>Génétique + <strong>obésité, sédentarité, alimentation</strong></td></tr>
             <tr><td><strong>Traitement</strong></td><td><strong>Insuline</strong> (injection ou pompe) à vie</td><td>Hygiène de vie, antidiabétiques oraux, puis insuline si nécessaire</td></tr>
-          </table>
+          </table></div>
 
           <h3>Complications à long terme</h3>
           <div class="g3">
